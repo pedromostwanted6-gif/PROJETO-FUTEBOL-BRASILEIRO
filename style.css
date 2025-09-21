@@ -1,0 +1,28 @@
+
+
+
+.blue{
+    background-color: rgb(79, 79, 236);
+}
+
+.win{
+    background-color: green;
+}
+
+.orange{
+    background-color: orange;
+}
+
+.ok{
+    background-color: grey;
+}
+
+.rebaixados{
+    background-color: red;
+}
+.btn{
+    display: flex;
+    cursor: pointer;
+    text-decoration: none;
+    
+}
